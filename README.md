@@ -1,5 +1,7 @@
-# Citrix Launcher
-
+<h1>
+  <img src="./icos/CitrixLauncher-cinza.ico" width="50" align="absmiddle">
+  Citrix Launcher
+</h1>
 Configure `CITRIX_USERNAME` no ficheiro `.env` e execute `OpenCitrix.bat`. Com uma password protegida configurada, o script usa um perfil Edge temporario e pede apenas o OTP.
 
 ## Instruções de instalação
