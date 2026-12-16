@@ -43,6 +43,9 @@ Para diagnosticar e resolver uma incompatibilidade de versões do Edge e do Edge
 
 O login completo, a selecao do recurso e a abertura da sessao dependem da configuracao da conta e devem ser testados com um OTP valido.
 
+## Diagrama
+https://gitdiagram.com/marcogasparcf/citrix-launcher
+
 <br><br>
 
 ---
